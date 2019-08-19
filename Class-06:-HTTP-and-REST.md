@@ -75,3 +75,5 @@ n.b. it's mandatory to place a new line between the message headers and the body
 ** PUT: updates - send a request to endpoint URI with id to specific resource - so server knows which to update
 ** DELETE: delete specified resource on the server (needs ID)
 ![REST Endpoint Examples](https://github.com/ginapult-401-advanced-javascript/seattle-javascript-401d31/blob/master/assets/css/endpoints%20for%20REST%20requests.PNG?raw=true)
+* authentication
+* github api has great documentation
