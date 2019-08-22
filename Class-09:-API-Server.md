@@ -16,18 +16,18 @@ n.b. unlike app.param(), router.param() doesn't accept an array of route params 
 [mongoose middleware](https://mongoosejs.com/docs/middleware.html)
 * 4 types: document, model, aggregate, query
 
-1. **document **- "this" refers to the document - it is supported for the following functions
+1. **document** - "this" refers to the document - it is supported for the following functions
   * validate
   * save
   * remove
   * init (n.b. init hooks are synchronous)
 
-2. query - "this" refers to the query - supported for:
+2. **query** - "this" refers to the query - supported for:
   * count, deleteMany, deleteOne, find, findOne, findOneAndDelete, findOneAndRemove, findOneAndUpdate, remove, update, updateOne, updateMany
 
-3. aggregate - for MyModel.aggregate() - executes when you call exec() on an aggregate object - "this" refers to the agg object
+3. **aggregate** - for MyModel.aggregate() - executes when you call exec() on an aggregate object - "this" refers to the agg object
 
-4. model - "this" refers to the model, it's supported for the insertMany model function
+4. **model** - "this" refers to the model, it's supported for the insertMany model function
 
 * all middleware types support pre and post hooks
 
