@@ -31,3 +31,7 @@ Protocol
 
 [OWASP auth cheatsheet](https://github.com/OWASP/CheatSheetSeries)
 * This repository contains all the cheat sheets of the project and represent the V2 of the OWASP Cheat Sheet Series project.
+***
+Bookmarks
+* [bcrypt docs](https://www.npmjs.com/package/bcrypt)
+* [jsonwebtoken docs](https://www.npmjs.com/package/jsonwebtoken)
