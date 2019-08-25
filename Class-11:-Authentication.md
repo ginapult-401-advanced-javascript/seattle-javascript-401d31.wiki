@@ -5,7 +5,7 @@
 * in code you see "salt" and "hash" and output that includes something like "$2b$10$"
 * can be used with Node.js
 
-[basic auth](https://en.wikipedia.org/wiki/Basic_access_authentication)* 
+[basic auth](https://en.wikipedia.org/wiki/Basic_access_authentication)
 * basic access authentication - method for a broswer (aka HTTP user agent) to provide a username and password
 * the simplest technique for enforcing access controls because it does not require cookies, session identifiers or login pages
 * it uses standard fields in the HTTP header, removing the need for handshakes
