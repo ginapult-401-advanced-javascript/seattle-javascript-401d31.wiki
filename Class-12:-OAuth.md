@@ -1,3 +1,5 @@
+![OAuth Process Flow](https://github.com/ginapult-401-advanced-javascript/seattle-javascript-401d31/blob/master/assets/css/oauth2-caseflow.png)
+
 [OAuth2 simplified](https://aaronparecki.com/oauth-2-simplified/)
 * Roles:
   * 3rd party app CLIENT - app attempting to get access to user's account - needs permission from user first
