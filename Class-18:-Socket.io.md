@@ -2,7 +2,9 @@ Socket.IO from Class Notes
 ![socket.io illustration](https://github.com/ginapult-401-advanced-javascript/seattle-javascript-401d31/blob/master/assets/css/socketio-illust.png)
 * real-time communication between server and clients - more flexible way to interact with clients and users
 * not used all the time because way more expensive
+
 --
+
 [Web Sockets](https://en.wikipedia.org/wiki/WebSocket)
 * web sockets computer communications protocol
 * distinct from HTTP, compatible with it
