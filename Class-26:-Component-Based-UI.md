@@ -2,7 +2,7 @@
 * js library, example:
 * ```ReactDOM.render(
   <h1>Hello, world!</h1>,
-  document.getElementById('root'));```
+  document.getElementById('root'));
 * new JS reminders:
   * let, const
   * class - no commas (unlike objects); this depends on how it's called
@@ -47,4 +47,4 @@ const element = (
   );
   ReactDOM.render(element, document.getElementById('root'));
 }
-setInterval(tick, 1000);```
+setInterval(tick, 1000);
