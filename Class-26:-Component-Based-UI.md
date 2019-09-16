@@ -37,14 +37,14 @@
   * root DOM node - everything inside is managed by React DOM - usually a single root DOM node
   * pass both React element and root into ReactDOM.render(): ```const element = <h1>Hello, world,/h1>; ReactDOM.render(element, document.getElementById('root'));```
 * React elements are immutable - once you create it, you can't change its children or attributes - like a single frame in a movie
-* React only updates what's necessary, e.g. only updates the clock tick, not the entire page: ```function tick() {
-```const element = (
-```    <div>
-```      <h1>Hello, world!</h1>
-```      <h2>It is {new ```Date().toLocaleTimeString()}.</h2>
-```    </div>
-```  );
-```  ReactDOM.render(element, ```document.getElementById('root'));
-```}
-
-```setInterval(tick, 1000);```
+* React only updates what's necessary, e.g. only updates the clock tick, not the entire page: 
+``` function tick() {
+const element = (
+    <div>
+      <h1>Hello, world!</h1>
+      <h2>It is {new Date().toLocaleTimeString()}.</h2>
+    </div>
+  );
+  ReactDOM.render(element, document.getElementById('root'));
+}
+setInterval(tick, 1000);```
