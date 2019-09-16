@@ -3,7 +3,7 @@
 * ```ReactDOM.render(
   <h1>Hello, world!</h1>,
   document.getElementById('root')
-);```
+);
 * new JS reminders:
   * let, const
   * class - no commas (unlike objects); this depends on how it's called
