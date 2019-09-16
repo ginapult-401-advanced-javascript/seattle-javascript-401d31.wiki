@@ -9,7 +9,8 @@
   * arrow functions - ```x => x*2 vs function(x) { return x*2;}```
 
 [introducing JSX](https://reactjs.org/docs/introducing-jsx.html)
-* variable declaration: ```const element = <h1>Hello, world!</h1>;```
+* variable declaration: 
+```const element = <h1>Hello, world!</h1>;```
 * JSX is a syntax extension in JS - used with React to describe what the UI should look like - like template but with full power of JS
 * JSX => React "elements"
 * Basics:
@@ -17,7 +18,7 @@
   * React - loosely coupled units called "components" that contain both markeup and logic
   * React doesn't require JSX but it's helpful as a visual aid when working with UI inside JS - also allows for more useful error and warning messages
 * embedding expressions in JSX
-  * ```const name = 'Joe';
+  ```const name = 'Joe';
   const element = <h1>Hello, {name}</h1>;
   ReactDOM.render( element, document.getByElementID('root'));```
 * any valid JS expression can go inside curlies - {2+2, user.firstName, formatName(user)}
