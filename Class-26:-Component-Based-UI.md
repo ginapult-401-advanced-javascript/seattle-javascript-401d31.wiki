@@ -2,11 +2,11 @@
 * js library, example:
 * ```ReactDOM.render(
   <h1>Hello, world!</h1>,
-  document.getElementById('root'));
+  document.getElementById('root'));```
 * new JS reminders:
   * let, const
   * class - no commas (unlike objects); this depends on how it's called
-  * arrow functions - ```x => x*2 vs function(x) { return x*2;}
+  * arrow functions - ```x => x*2 vs function(x) { return x*2;}```
 
 [introducing JSX](https://reactjs.org/docs/introducing-jsx.html)
 * variable declaration: ```const element = <h1>Hello, world!</h1>;```
