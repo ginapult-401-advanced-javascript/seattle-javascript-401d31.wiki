@@ -1,6 +1,6 @@
 [react hello world](https://facebook.github.io/react/docs/hello-world.html)
 * js library, example:
-* ```ReactDOM.render(
+```ReactDOM.render(
   <h1>Hello, world!</h1>,
   document.getElementById('root'));
 * new JS reminders:
