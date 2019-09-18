@@ -37,6 +37,43 @@ class Welcome extends React.Component {
 ***
 
 [handling events](https://facebook.github.io/react/docs/handling-events.html)
+* react uses camelCase for events
+* with JSX pass a fxn as the event handler rather than a string, e.g.:
+```
+<button onclick="activateLasers()">
+  Activate Lasers
+</button>
+```
+in React is...
+```
+<button onClick={activateLasers}>
+  Activate Lasers
+</button>
+```
+* cannot return false to prevent default behavior in React - have to call `preventDefault` explicitly, e.g. in html...
+```
+<a href="#" onclick="console.log('The link was clicked.'); return false">
+  Click me
+</a>
+```
+in React...
+```
+function ActionLink() {
+  function handleClick(e) {
+    e.preventDefault();
+    console.log('The link was clicked.');
+  }
+
+  return (
+    <a href="#" onClick={handleClick}>
+      Click me
+    </a>
+  );
+}
+```
+* 'e' is a synthetic event
+* don't need to call addEventListener to add listeners - instead just provide a listener when element initially rendered
+* two ways to get around bind: use class fields to correctly bind callbacks OR can use arrow function in the callback
 
 ***
 [forms](https://facebook.github.io/react/docs/forms.html)
