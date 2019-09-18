@@ -1,5 +1,5 @@
 [setState explained](https://css-tricks.com/understanding-react-setstate/)
-* `setState()` - only legit way to update state after initial state setup -e.g. `setState({ searchTerm: event.target.value })
+* `setState()` - only legit way to update state after initial state setup -e.g. `setState({ searchTerm: event.target.value })`
 * Reconciliation: user input > setState() triggered > rerender with new state
 * rule of thumb: never mutate state directly - always use setState() - mutating directly no rerender
 * pass a function to setState - increment/decrement for example
