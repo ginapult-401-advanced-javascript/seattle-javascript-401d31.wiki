@@ -77,3 +77,5 @@ function ActionLink() {
 
 ***
 [forms](https://facebook.github.io/react/docs/forms.html)
+* in most cases helpful to use "controlled components" technique - to have a JS function that handles the submission of the form and has access to the data that the user entered into the form
+* in React - mutable state kept under state property of components and only updated with `setState()`
