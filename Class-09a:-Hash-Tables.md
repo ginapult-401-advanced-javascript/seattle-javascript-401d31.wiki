@@ -24,8 +24,14 @@
 * each index of the array contains buckets - each bucket hold one key-value pair combo
 * a perfect hash never has collisions
 * collisions solved by initializing a linkedlist in each bucket
-```Bucket 92: [{Pioneer Square: 98104} --> {Alki Beach: 98116}]
-``` vs ```Bucket 92: [{98104} --> {98116}]``` if you didn't store the key
+```
+Bucket 92: [{Pioneer Square: 98104} --> {Alki Beach: 98116}]
+``` 
+vs 
+```
+Bucket 92: [{98104} --> {98116}]
+``` 
+if you didn't store the key
 
 ## Process to STORE values
 * accept a key
