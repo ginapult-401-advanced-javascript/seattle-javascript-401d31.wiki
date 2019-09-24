@@ -1,5 +1,7 @@
 [Intro to Hash Tables](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-30/resources/Hashtables.html)
 ## What is a hashtable?
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Hash_table_3_1_1_0_1_0_0_SP.svg/630px-Hash_table_3_1_1_0_1_0_0_SP.svg.png)
+
 * hash - result of an algorithm that takes an incoming string and converts it into a value to determine the index of the array
 * buckets - what's contained in each index of the array of the hashtable - bucket=indicie - could contain multiple key/value pairs if collision occurs
 * collision - when more than one key gets hashed to the same location of the hashtable
@@ -94,5 +96,4 @@ if you didn't store the key
 * maps keys to values
 * uses hash value to compute and index into an array of buckets or slots, from which the desired value can be found
 * more efficient than search trees or other table lookup structure - so widely used for computer software, associative arrays, database indexing, caches and sets
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Hash_table_3_1_1_0_1_0_0_SP.svg/630px-Hash_table_3_1_1_0_1_0_0_SP.svg.png)
 
